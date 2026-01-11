@@ -1,0 +1,10 @@
+.headings{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.headings:hover{
+    color: hsl(47, 88%, 63%) ;
+    cursor: pointer;
+}
+

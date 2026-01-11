@@ -1,0 +1,12 @@
+.profile{
+    width: 60px;
+}
+.name
+{
+    font-weight: bold;
+    font-size: 20px;
+}
+.per{
+    display: flex;
+    gap: 15px;
+}
